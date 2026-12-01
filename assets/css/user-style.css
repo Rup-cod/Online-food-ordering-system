@@ -1,0 +1,498 @@
+/* =====================================
+   ONLINE FOOD WEBSITE - USER SIDE
+   ===================================== */
+
+
+/* ---------- General Website ---------- */
+
+.user-site {
+    background-color: #fffaf5;
+    color: #292929;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ---------- Navbar ---------- */
+
+.user-navbar {
+    background: linear-gradient(135deg, #191919, #343434);
+    padding: 14px 0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* ---------- Website Brand ---------- */
+
+.user-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #ffffff !important;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    transition: color 0.3s ease;
+}
+
+
+.user-brand:hover {
+    color: #ffb347 !important;
+}
+
+
+.brand-icon {
+    font-size: 30px;
+}
+
+
+/* ---------- Mobile Menu Button ---------- */
+
+.user-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    padding: 7px 10px;
+}
+
+
+.user-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(255, 179, 71, 0.25);
+}
+
+
+/* ---------- Navbar Links ---------- */
+
+.user-nav-links {
+    align-items: center;
+    gap: 8px;
+}
+
+
+.user-nav-link {
+    position: relative;
+    color: #ffffff !important;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 15px !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+
+/* Link Hover Effect */
+
+.user-nav-link:hover {
+    color: #ffb347 !important;
+    background-color: rgba(255, 255, 255, 0.09);
+    transform: translateY(-2px);
+}
+
+
+/* Active Page Link */
+
+.user-nav-link.active {
+    color: #ffb347 !important;
+    background-color: rgba(255, 179, 71, 0.12);
+}
+
+
+/* ---------- Login Button ---------- */
+
+.user-login {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff8c42, #ff5e3a);
+    color: #ffffff !important;
+    padding: 10px 23px !important;
+    margin-left: 5px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+.user-login:hover {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #ff5e3a, #e84322);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(255, 94, 58, 0.3);
+}
+
+
+/* ---------- Logout Button ---------- */
+
+.user-logout {
+    display: inline-block;
+    background-color: #dc3545;
+    color: #ffffff !important;
+    padding: 10px 23px !important;
+    margin-left: 5px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+.user-logout:hover {
+    color: #ffffff !important;
+    background-color: #b02a37;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(220, 53, 69, 0.25);
+}
+
+
+/* =====================================
+   HOME PAGE STYLING
+   ===================================== */
+
+
+/* ---------- Home Banner ---------- */
+
+.home-banner {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #fff0df, #ffd5bd);
+    border: 1px solid #ffe0cc;
+    border-radius: 22px;
+    padding: 65px 25px;
+    box-shadow: 0 10px 30px rgba(109, 65, 34, 0.10);
+}
+
+
+.home-banner h1 {
+    color: #252525;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+
+.home-banner p {
+    color: #5f5148;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ---------- Main Buttons ---------- */
+
+.home-button {
+    display: inline-block;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 28px;
+    margin: 6px 4px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+.home-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Orange Button */
+
+.home-button-orange {
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff8c42, #ff5e3a);
+}
+
+
+.home-button-orange:hover {
+    color: #ffffff;
+    background: linear-gradient(135deg, #f4772c, #e84322);
+}
+
+
+/* Dark Button */
+
+.home-button-dark {
+    color: #ffffff;
+    background: linear-gradient(135deg, #292929, #494949);
+}
+
+
+.home-button-dark:hover {
+    color: #ffffff;
+    background: #111111;
+}
+
+
+/* Green Button */
+
+.home-button-green {
+    color: #ffffff;
+    background: linear-gradient(135deg, #198754, #20a464);
+}
+
+
+.home-button-green:hover {
+    color: #ffffff;
+    background: #146c43;
+}
+
+
+/* =====================================
+   HOME PRODUCT CARDS
+   ===================================== */
+
+
+/* ---------- Section Heading ---------- */
+
+.home-section-title {
+    color: #292929;
+    font-size: 34px;
+    font-weight: 800;
+    text-align: center;
+}
+
+
+.home-section-description {
+    color: #777777;
+    font-size: 16px;
+    text-align: center;
+}
+
+
+/* ---------- Product Card ---------- */
+
+.home-food-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #f0e5dc;
+    border-radius: 18px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.home-food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 13px 28px rgba(0, 0, 0, 0.13);
+}
+
+
+/* ---------- Product Image ---------- */
+
+.home-food-image {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+
+.home-food-card:hover .home-food-image {
+    transform: scale(1.05);
+}
+
+
+/* ---------- Product Details ---------- */
+
+.home-food-card .card-body {
+    padding: 22px;
+}
+
+
+.home-food-card .card-title {
+    color: #292929;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+
+.home-food-card .card-text {
+    color: #555555;
+    font-size: 16px;
+}
+
+
+.home-food-card .food-price {
+    color: #198754;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+
+/* ---------- Order Buttons ---------- */
+
+.home-order-button {
+    display: block;
+    width: 100%;
+    padding: 11px 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #198754, #22a06b);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+.home-order-button:hover {
+    color: #ffffff;
+    background: linear-gradient(135deg, #146c43, #198754);
+    transform: translateY(-2px);
+}
+
+
+.home-login-order-button {
+    display: block;
+    width: 100%;
+    padding: 11px 15px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff8c42, #ff5e3a);
+    color: #ffffff;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+.home-login-order-button:hover {
+    color: #ffffff;
+    background: #e84322;
+    transform: translateY(-2px);
+}
+
+
+/* ---------- View All Products ---------- */
+
+.home-view-all {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid #ff6b35;
+    border-radius: 30px;
+    color: #ff6b35;
+    background-color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+.home-view-all:hover {
+    color: #ffffff;
+    background-color: #ff6b35;
+    box-shadow: 0 5px 14px rgba(255, 107, 53, 0.22);
+}
+
+
+/* ---------- My Account Section ---------- */
+
+.home-account-section {
+    background: linear-gradient(135deg, #e8f8ed, #d5f1de);
+    border: 1px solid #c8e8d1;
+    border-radius: 18px;
+    padding: 35px 20px;
+    box-shadow: 0 6px 20px rgba(25, 135, 84, 0.07);
+}
+
+
+.home-account-section h2 {
+    color: #17683f;
+    font-weight: 800;
+}
+
+
+/* ---------- Contact Section ---------- */
+
+.home-contact-section {
+    background: linear-gradient(135deg, #ffffff, #f0f3fa);
+    border: 1px solid #e4e8f0;
+    border-radius: 18px;
+    padding: 35px 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+.home-contact-section h2 {
+    color: #292929;
+    font-weight: 800;
+}
+
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 991px) {
+
+    .user-navbar {
+        padding: 12px 0;
+    }
+
+    .user-nav-links {
+        align-items: stretch;
+        gap: 4px;
+        padding-top: 15px;
+    }
+
+    .user-nav-link {
+        padding: 11px 14px !important;
+    }
+
+    .user-login,
+    .user-logout {
+        display: block;
+        margin: 7px 0;
+        text-align: center;
+    }
+
+    .home-banner {
+        padding: 45px 20px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .user-brand {
+        font-size: 21px;
+    }
+
+    .brand-icon {
+        font-size: 26px;
+    }
+
+    .home-banner {
+        padding: 35px 18px;
+        border-radius: 16px;
+    }
+
+    .home-banner p {
+        font-size: 15px;
+    }
+
+    .home-section-title {
+        font-size: 28px;
+    }
+
+    .home-food-image {
+        height: 210px;
+    }
+
+    .home-button {
+        padding: 11px 22px;
+        font-size: 15px;
+    }
+
+}

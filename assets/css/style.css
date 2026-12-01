@@ -1,0 +1,5 @@
+body { background:#f5f6fa; }
+.sidebar { min-height:calc(100vh - 56px); background:#212529; }
+.sidebar a { display:block; color:white; text-decoration:none; padding:10px 8px; border-bottom:1px solid #343a40; }
+.sidebar a:hover { background:#343a40; }
+.card { box-shadow:0 2px 8px rgba(0,0,0,.06); }
